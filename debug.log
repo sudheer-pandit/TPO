@@ -1,0 +1,7 @@
+[0812/235456.100:ERROR:crashpad_client_win.cc(188)] crash server did not respond, self-terminating
+[0812/235457.899:ERROR:crashpad_client_win.cc(188)] crash server did not respond, self-terminating
+[0812/235507.467:ERROR:registration_protocol_win.cc(108)] CreateFile: The system cannot find the file specified. (0x2)
+[0812/235510.320:ERROR:registration_protocol_win.cc(108)] CreateFile: The system cannot find the file specified. (0x2)
+[0812/235515.151:ERROR:registration_protocol_win.cc(108)] CreateFile: The system cannot find the file specified. (0x2)
+[0813/232140.475:ERROR:crashpad_client_win.cc(188)] crash server did not respond, self-terminating
+[0813/232140.596:ERROR:registration_protocol_win.cc(108)] CreateFile: The system cannot find the file specified. (0x2)
